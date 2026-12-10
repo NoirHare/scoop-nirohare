@@ -1,0 +1,32 @@
+{
+    "version": "0.8.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Ray-lea/Argus/releases/download/v0.8.0/Argus_0.8.0_x64.exe",
+            "hash": "cb58ed8061b9457cd30c8088fac00eba2efef4f2d23942c8344169c26aae993b",
+            "bin": [["Argus_0.8.0_x64.exe", "argus"]],
+            "shortcuts": [["Argus_0.8.0_x64.exe", "Argus"]]
+        },
+        "arm64": {
+            "url": "https://github.com/Ray-lea/Argus/releases/download/v0.8.0/Argus_0.8.0_arm64.exe",
+            "hash": "ab54b6219121f622f497afd58c12f42b5ad332bf41c4c1c3f46a0137874918cc",
+            "bin": [["Argus_0.8.0_arm64.exe", "argus"]],
+            "shortcuts": [["Argus_0.8.0_arm64.exe", "Argus"]]
+        }
+    },
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64.exe",
+                "bin": [["Argus_$version_x64.exe", "argus"]],
+                "shortcuts": [["Argus_$version_x64.exe", "Argus"]]
+            },
+            "arm64": {
+                "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_arm64.exe",
+                "bin": [["Argus_$version_arm64.exe", "argus"]],
+                "shortcuts": [["Argus_$version_arm64.exe", "Argus"]]
+            }
+        }
+    }
+}
