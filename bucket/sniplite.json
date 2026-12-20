@@ -1,0 +1,19 @@
+{
+    "version": "1.7.6",
+    "homepage": "https://github.com/MrTangLuyao/sniplite",
+    "license": "MIT",
+    "url": "https://github.com/MrTangLuyao/sniplite/releases/download/v1.7.6/sniplite_1.7.6_portable_with_OCR_x64.exe#/dl.7z",
+    "hash": "587dd410632887b888723fb9d44d74d85591bb444f5296eebabd070a6a487d92",
+    "pre_install": "if (!(Test-Path \"$persist_dir\\sniplite.ini\")) { New-Item -ItemType File -Path \"$dir\\sniplite.ini\" -Force | Out-Null }",
+    "persist": "sniplite.ini",
+    "shortcuts": [
+        [
+            "sniplite.exe",
+            "sniplite"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/MrTangLuyao/sniplite/releases/download/v$version/sniplite_$version_portable_with_OCR_x64.exe#/dl.7z"
+    }
+}
